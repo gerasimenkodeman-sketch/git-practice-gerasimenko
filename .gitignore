@@ -75,3 +75,10 @@ NOTES.md
 *.sql.gz
 dump.sql
 backup_*.sql
+
+
+*.tmp
+*.bak 
+
+
+
